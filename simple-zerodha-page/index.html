@@ -1,0 +1,36 @@
+<!-- 1️⃣ Added align-items:center in navbar -->
+<!-- Flexbox has two axes: justify-content (horizontal) and align-items (vertical) -->
+<!-- Without align-items:center, the logo and menu items won't align vertically -->
+
+
+<div style="display: flex; justify-content: space-between;align-items: center; padding: 5px 100px; box-shadow:2px 1px 2px  #eee;">
+        <!-- in img tag we can use width to resize the img and we dont use padding in img -->
+    <img width = "120" src="/simple-zerodha-page/logo.png" height="20px"/>
+    <div style = "display: flex;">
+          <!--   // ctrl + / to comment the code in vs code
+            // we can use cursor pointer to make the mouse pointer a hand when we hover over the element or to indicate that the element is clickable 
+// ctrl+d to select every instance of the word and edit it at the same time
+ -->
+  <div style="padding: 15px; color: #666; cursor: pointer;">Signup</div>
+  <div style="padding: 15px; color: #666" cursor: pointer;>About</div>
+  <div style="padding: 15px; color: #666" cursor: pointer;>Prodcut</div>
+  <div style="padding: 15px; color: #666" cursor: pointer;>Pricing</div>
+  <div style="padding: 15px; color: #666" cursor: pointer;>Support</div>
+  </div>
+</div> 
+<div style="display: flex; justify-content: center; padding-top: 80px;">
+    <img width="900" src="/simple-zerodha-page/image.png"></img>
+</div>
+
+<!-- margin:0 removes default browser margin from h1 and h2 which was creating extra gap -->
+<div style="padding-top: 10px; display: flex; justify-content: center;">
+<h1 style="font-weight: 500; font-size:34px; margin: 0;">Invest in everything</h1>
+</div>
+<div style="padding-top: 20px; display: flex; justify-content: center;">
+<h2 style="font-weight: 400;font-size: 25px; margin: 0;">Online platform to invest in stocks, derivatives,mutual funds,and more</h2>
+</div>
+
+<!-- padding-top adds controlled spacing between subtitle and button -->
+<div style="padding-top:20px; display: flex; justify-content: center;">
+<button style="background-color:#3387ed ; color: white; border: none; padding: 12px 30px;border:none; border-radius: 4px; cursor: pointer; font-size: 18px;">Sign up now</button>
+</div>
